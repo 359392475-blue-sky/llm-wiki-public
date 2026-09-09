@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- file:// 打开时 type=module 无法工作，下面脚本单独给出说明 -->
+    <script>
+      if (location.protocol === 'file:') {
+        document.addEventListener('DOMContentLoaded', function () {
+          document.body.innerHTML = [
+            '<style>',
+            'body{font-family:system-ui,sans-serif;margin:0;padding:28px;max-width:40rem;line-height:1.65;color:#1c1917;background:#f5f0e5}',
+            'code{font-size:0.9em;background:#e8e4dc;padding:2px 8px;border-radius:4px}',
+            'ol{padding-left:1.2rem}',
+            '</style>',
+            '<h1>不能通过「本地文件」打开这一页</h1>',
+            '<p>地址栏若是 <code>file:///...</code>，浏览器不会按开发服务器去加载脚本，页面会空白或只有壳子。</p>',
+            '<p><strong>请改用下面任一方式：</strong></p>',
+            '<ol>',
+            '<li>终端执行：<code>cd frontend && npm install && npm run dev</code>，再打开终端里的 <code>http://127.0.0.1:5173/</code></li>',
+            '<li>或执行：<code>npm run build:standalone</code>，用浏览器打开生成的 <code>dist/llm-wiki-standalone.html</code>（内嵌 wiki 快照）</li>',
+            '</ol>',
+          ].join('');
+        });
+      }
+    </script>
+    <title>LLM Wiki · 只读浏览</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Noto+Serif+SC:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a href="#/" class="brand">LLM Wiki</a>
+      <nav class="nav">
+        <a href="#/intro">介绍</a>
+        <a href="#/">馆藏索引</a>
+        <a href="#/search">搜索</a>
+        <a href="#/inbox">采集→入库</a>
+        <a href="#/review">审核队列</a>
+        <a href="#/graph">关系图</a>
+        <a href="#/health">健康看板</a>
+        <a href="#/log">操作日志</a>
+      </nav>
+      <div class="tenant-picker" id="tenantPicker">
+        <label>业务线</label>
+        <select id="tenantSelect"></select>
+      </div>
+      <div class="role-picker" id="rolePicker">
+        <label>身份</label>
+        <select id="roleSelect">
+          <option value="member">成员</option>
+          <option value="content-steward">内容管家</option>
+          <option value="admin">管理员</option>
+        </select>
+        <span class="role-hint" id="roleHint">POC 期本地切换，M4 接演示账号</span>
+      </div>
+    </header>
+    <main id="app" class="main"></main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,21 @@
+{
+  "name": "llm-wiki-frontend",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:open": "vite --open",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "3d-force-graph": "^1.80.0",
+    "gray-matter": "^4.0.3",
+    "js-yaml": "^4.1.1",
+    "marked": "^15.0.6",
+    "three-spritetext": "^1.10.0"
+  },
+  "devDependencies": {
+    "vite": "^6.1.0"
+  }
+}

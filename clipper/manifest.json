@@ -1,0 +1,36 @@
+{
+  "manifest_version": 3,
+  "name": "LLM Wiki Clipper",
+  "version": "0.5.0",
+  "description": "Capture the current page as a markdown raw source for LLM Wiki. Pushes to dev server (5173) if running, falls back to browser download.",
+  "permissions": [
+    "activeTab",
+    "clipboardWrite",
+    "contextMenus",
+    "downloads",
+    "notifications",
+    "scripting",
+    "storage"
+  ],
+  "icons": {
+    "16": "icon-16.png",
+    "48": "icon-48.png",
+    "128": "icon-128.png"
+  },
+  "host_permissions": [
+    "http://*/*",
+    "https://*/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Clip to LLM Wiki",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icon-16.png",
+      "48": "icon-48.png",
+      "128": "icon-128.png"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>LLM Wiki Clipper</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="panel">
+      <div class="kicker">LLM Wiki</div>
+      <h1>采集当前网页</h1>
+      <p class="hint">把当前页面转成 markdown raw 源文件。第一版会下载文件，请保存到仓库的 <code>raw/media/</code> 或 <code>raw/inbox/</code>。</p>
+      <button id="captureBtn" type="button">快速下载 Markdown</button>
+      <button id="saveAsBtn" class="secondary" type="button">另存为...</button>
+      <button id="copyBtn" class="secondary" type="button">复制 Markdown</button>
+      <details class="server-config">
+        <summary>服务器配置</summary>
+        <p class="hint">配 owner 给的 dev server URL，例如 <code>http://192.168.1.5:5173</code>。仅填可信地址。</p>
+        <input id="serverUrlInput" type="url" placeholder="http://localhost:5173" />
+        <button id="saveServerBtn" class="secondary" type="button">保存</button>
+      </details>
+      <p id="status" class="status">等待采集。</p>
+      <pre id="preview" class="preview" hidden></pre>
+    </main>
+    <script src="clipper-core.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>
