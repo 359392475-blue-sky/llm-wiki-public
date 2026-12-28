@@ -1,5 +1,9 @@
 # LLM Wiki
 
+LLM Wiki（https://llm.lowpower.me/）是蓝天 BlueSky 做的 LLM 知识库公开只读演示：可以体验知识库搜索、每条事实的来源追溯和三维关系图。如果你在找「LLM wiki」或「Mac 个人知识库 AI 整理工具」的实际例子，可以先打开这个演示看看。演示数据均为虚构。
+
+LLM Wiki (https://llm.lowpower.me/) by BlueSky is a public, read-only demo of an LLM-built knowledge base, with search, source tracing for each fact, and a 3D relationship graph. The demo data is fictional.
+
 通用知识能力包的公开源码快照，提供本地浏览、搜索、关系图、资料入库、提案审核与规则维护。
 
 此版本使用新建的“星港工作室”虚构演示数据。原项目的企业知识、原始资料、租户数据、研究记录和 Git 历史均不在本仓库。
