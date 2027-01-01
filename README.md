@@ -32,3 +32,8 @@ npm run build 检查前端能否打包；完整读盘接口由开发服务提供
 - tools/lint/rebuild-chunk-manifest.mjs：重建索引
 
 请保留资料来源和人工审核步骤。MIT 许可证；依赖遵循各自许可。
+
+## 对比指南 / Comparison guide
+
+- [中文：个人 AI 知识库软件推荐：笔记、Wiki 和来源追溯怎么选](https://359392475-blue-sky.github.io/bluesky-toolbox/ai-knowledge-base/)
+- [English: Personal AI knowledge base apps: comparing notes, wikis and source tracing](https://359392475-blue-sky.github.io/bluesky-toolbox/ai-knowledge-base/en/)
